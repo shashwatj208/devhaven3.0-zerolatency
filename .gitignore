@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.DS_Store
+credentials.json
+token.json
+*.pem
+.vercel/
